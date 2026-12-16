@@ -1,16 +1,22 @@
-## Hi there 👋
+```
+━━┳━━  ┏━━━╸  ╻   ╻  ┏┓  ╻  ┏━━━┓
+ ·┃··· ┣━━··· ┣━━━┫· ┃┗┓ ┃· ┣━━━┫·
+  ┃·   ┃···   ┃···┃· ┃·┗┓┃· ┃···┃·
+  ╹·   ┗━━━╸  ╹·  ╹· ╹· ┗┛· ╹·  ╹·
+   ·    ·····  ·   ·  ·  ··  ·   ·
 
-<!--
-**tehnaa/tehnaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+  créateur. étudiant ia & data.
+  je construis avec l'ia pendant que je l'étudie.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+  je fais ........ sites web, saas, automatisations, tableaux de bord
+  je crée ........ blender 3d, photoshop, premiere pro
+  en cours ....... un jeu vidéo
+
+  certifs ........ anthropic ai fluency (100/100)
+                   google analytics 4
+                   ibm ia générative (en cours)
+
+  bientôt ........ projets, skills, plugins et outils en libre accès
+```
